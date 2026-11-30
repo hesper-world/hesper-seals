@@ -1,0 +1,8 @@
+{
+  "genesis": "2026-09-07T12:53:20Z",
+  "hash_version": 25,
+  "resolved_at": "2026-11-30T07:00:05+00:00",
+  "sealed_at": "2026-11-30T07:00:18+00:00",
+  "state_hash": "042fb8d75bc4ca9e93a8d4c68ab1efb205acbbc4196f8ff7cc1fef3f0f7c210c",
+  "turn": 170
+}
